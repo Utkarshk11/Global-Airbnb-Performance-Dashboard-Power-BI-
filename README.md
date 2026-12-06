@@ -31,9 +31,8 @@ The project analyzes:
 
 ### 🏠 Page 1: Global Performance & Listing Growth
 
-![Global Airbnb Performance Dashboard - Overview](Images/Airbnb_Overview.png)
+<img width="1137" height="826" alt="Screenshot 2026-12-06 205315" src="https://github.com/user-attachments/assets/54906118-e21c-4350-952e-0b0b9c1bc766" />
 
-<img width="1575" height="1200" alt="Airbnb_page-0001" src="https://github.com/user-attachments/assets/7e8be598-21ae-4669-8b43-92c0cda35b81" />
 
 This page provides a high-level overview of Airbnb's marketplace performance and analyzes the evolution of new listings between 2008 and 2020.
 
@@ -66,9 +65,9 @@ Airbnb experienced significant listing growth until 2015. Growth slowed during 2
 
 ### 🌆 Page 2: Market Share & Customer Ratings
 
-![Global Airbnb Performance Dashboard - Market Share](Images/Airbnb_Market_Share.png)
+<img width="1131" height="828" alt="Screenshot 2026-12-06 205112" src="https://github.com/user-attachments/assets/85aec6dc-6098-403f-8188-476ba88254c6" />
 
-<img width="1575" height="1200" alt="Airbnb_page-0002" src="https://github.com/user-attachments/assets/cae87bad-e764-411a-8709-fc9f4c41086e" />
+<img width="1162" height="827" alt="Screenshot 2026-12-06 205040" src="https://github.com/user-attachments/assets/9f6225b4-fec1-4779-9d71-4568bd092bda" />
 
 This page analyzes Airbnb's geographical market distribution and customer satisfaction across 10 major cities.
 
@@ -114,9 +113,7 @@ Compared ratings across Bangkok, Istanbul, Hong Kong, Rome, New York, Paris, Syd
 
 ### ⭐ Page 3: Review Frequency, Seasonality & Host Trust
 
-![Global Airbnb Performance Dashboard - Reviews and Trust](Images/Airbnb_Reviews_Trust.png)
-
-<img width="1575" height="1200" alt="Airbnb_page-0003" src="https://github.com/user-attachments/assets/21a64737-74ec-4703-899b-188c7d1c3082" />
+<img width="1136" height="830" alt="Screenshot 2026-12-06 205142" src="https://github.com/user-attachments/assets/d48b8d7d-507c-4f94-9819-9b8f9363bbfa" />
 
 This page explores customer review behaviour, seasonal review patterns, and host identity verification.
 
